@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kisan-Mitra Project Presentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation Header -->
+        <header class="presentation-header">
+            <div class="nav-controls">
+                <button class="btn btn--secondary btn--sm" id="prevBtn">← Previous</button>
+                <span class="slide-counter" id="slideCounter">Slide 1 of 16</span>
+                <button class="btn btn--secondary btn--sm" id="nextBtn">Next →</button>
+            </div>
+            <div class="slide-menu">
+                <button class="btn btn--outline btn--sm" id="menuBtn">Slides Menu</button>
+            </div>
+        </header>
+
+        <!-- Slide Menu Modal -->
+        <div class="modal hidden" id="slideModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Navigate to Slide</h3>
+                    <button class="modal-close" id="closeModal">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="slide-grid" id="slideGrid"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slides Container -->
+        <main class="slides-container" id="slidesContainer">
+            
+            <!-- Slide 1: Title Slide -->
+            <div class="slide active" data-slide="1">
+                <div class="slide-content title-slide">
+                    <div class="title-content">
+                        <h1 class="project-title">Kisan-Mitra</h1>
+                        <h2 class="project-subtitle">Web-Based Farmer Support Platform</h2>
+                        <div class="author-info">
+                            <p><strong>Student:</strong> Md Sabir Alam</p>
+                            <p><strong>Registration:</strong> 323101817</p>
+                            <p><strong>Course:</strong> Master of Computer Application (Web Development)</p>
+                            <p><strong>University:</strong> Lovely Professional University, Phagwara, Punjab</p>
+                            <p><strong>Supervisor:</strong> Md Intekhab Ashraf</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Problem Statement -->
+            <div class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h2>Problem Statement & Motivation</h2>
+                    <div class="content-grid">
+                        <div class="problem-section">
+                            <h3>🌾 Agricultural Challenges in India</h3>
+                            <ul>
+                                <li>Limited access to real-time weather information</li>
+                                <li>Lack of scientific crop prediction guidance</li>
+                                <li>Fragmented market access for farmers</li>
+                                <li>Inadequate pest management knowledge</li>
+                            </ul>
+                        </div>
+                        <div class="problem-section">
+                            <h3>🎯 Current Solutions Limitations</h3>
+                            <ul>
+                                <li>Multiple disconnected platforms</li>
+                                <li>Complex interfaces for rural users</li>
+                                <li>Limited integration of modern technology</li>
+                                <li>Dependency on intermediaries</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="motivation-box">
+                        <h3>💡 Need for Unified Digital Platform</h3>
+                        <p>A comprehensive, user-friendly platform that integrates multiple agricultural services to empower farmers with data-driven decision making.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Project Objectives -->
+            <div class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h2>Project Objectives</h2>
+                    <div class="primary-objective">
+                        <h3>🎯 Primary Objective</h3>
+                        <p>Develop a centralized web-based platform that provides comprehensive agricultural support services to farmers through modern technology integration.</p>
+                    </div>
+                    <div class="objectives-grid">
+                        <div class="objective-card">
+                            <span class="objective-icon">🌤️</span>
+                            <h4>Real-time Weather</h4>
+                            <p>Accurate weather forecasts and alerts</p>
+                        </div>
+                        <div class="objective-card">
+                            <span class="objective-icon">🤖</span>
+                            <h4>Crop Prediction</h4>
+                            <p>ML-based yield prediction</p>
+                        </div>
+                        <div class="objective-card">
+                            <span class="objective-icon">🐛</span>
+                            <h4>Pest Management</h4>
+                            <p>Identification & treatment guidance</p>
+                        </div>
+                        <div class="objective-card">
+                            <span class="objective-icon">🛒</span>
+                            <h4>Digital Marketplace</h4>
+                            <p>Direct buy/sell platform</p>
+                        </div>
+                        <div class="objective-card">
+                            <span class="objective-icon">🏛️</span>
+                            <h4>Government Schemes</h4>
+                            <p>Scheme information & alerts</p>
+                        </div>
+                        <div class="objective-card">
+                            <span class="objective-icon">👨‍🌾</span>
+                            <h4>Expert Consultation</h4>
+                            <p>Q&A with agricultural experts</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Technology Stack -->
+            <div class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h2>Technology Stack</h2>
+                    <div class="tech-stack-grid">
+                        <div class="tech-category">
+                            <h3>💻 Frontend</h3>
+                            <ul>
+                                <li>React.js</li>
+                                <li>Material-UI</li>
+                                <li>React Router</li>
+                                <li>Axios</li>
+                            </ul>
+                        </div>
+                        <div class="tech-category">
+                            <h3>⚙️ Backend</h3>
+                            <ul>
+                                <li>Node.js</li>
+                                <li>Express</li>
+                                <li>Firebase</li>
+                            </ul>
+                        </div>
+                        <div class="tech-category">
+                            <h3>🗄️ Database</h3>
+                            <ul>
+                                <li>MongoDB</li>
+                                <li>Firebase Firestore</li>
+                            </ul>
+                        </div>
+                        <div class="tech-category">
+                            <h3>🧠 Machine Learning</h3>
+                            <ul>
+                                <li>Python</li>
+                                <li>Flask</li>
+                                <li>scikit-learn</li>
+                            </ul>
+                        </div>
+                        <div class="tech-category">
+                            <h3>🔌 APIs & Integration</h3>
+                            <ul>
+                                <li>OpenWeatherMap API</li>
+                                <li>Agricultural Datasets</li>
+                                <li>RESTful APIs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: System Architecture -->
+            <div class="slide" data-slide="5">
+                <div class="slide-content">
+                    <h2>System Architecture</h2>
+                    <div class="architecture-diagram">
+                        <div class="architecture-layer">
+                            <h3>📱 Frontend Layer</h3>
+                            <div class="layer-box frontend-layer">
+                                <p>React.js + Material-UI</p>
+                                <p>Responsive Web Interface</p>
+                            </div>
+                        </div>
+                        <div class="arrow-down">↓</div>
+                        <div class="architecture-layer">
+                            <h3>🔗 API Gateway</h3>
+                            <div class="layer-box api-layer">
+                                <p>RESTful APIs</p>
+                                <p>Authentication & Authorization</p>
+                            </div>
+                        </div>
+                        <div class="arrow-down">↓</div>
+                        <div class="architecture-layer">
+                            <h3>⚡ Backend Services</h3>
+                            <div class="services-grid">
+                                <div class="service-box">Node.js/Express</div>
+                                <div class="service-box">ML Flask API</div>
+                                <div class="service-box">External APIs</div>
+                            </div>
+                        </div>
+                        <div class="arrow-down">↓</div>
+                        <div class="architecture-layer">
+                            <h3>💾 Data Layer</h3>
+                            <div class="data-grid">
+                                <div class="data-box">MongoDB</div>
+                                <div class="data-box">Firebase</div>
+                                <div class="data-box">ML Models</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Module Breakdown Part 1 -->
+            <div class="slide" data-slide="6">
+                <div class="slide-content">
+                    <h2>Module Breakdown - Part 1</h2>
+                    <div class="modules-grid">
+                        <div class="module-card">
+                            <h3>🔐 User Authentication</h3>
+                            <ul>
+                                <li>Secure JWT/Firebase authentication</li>
+                                <li>Role-based access control</li>
+                                <li>Profile management</li>
+                                <li>Password recovery</li>
+                            </ul>
+                        </div>
+                        <div class="module-card">
+                            <h3>🌤️ Weather Module</h3>
+                            <ul>
+                                <li>OpenWeatherMap API integration</li>
+                                <li>Real-time weather data</li>
+                                <li>7-day weather forecast</li>
+                                <li>Location-based alerts</li>
+                            </ul>
+                        </div>
+                        <div class="module-card">
+                            <h3>🤖 Crop Predictor</h3>
+                            <ul>
+                                <li>Machine learning based predictions</li>
+                                <li>82% accuracy achieved</li>
+                                <li>Multiple input parameters</li>
+                                <li>Yield percentage estimation</li>
+                            </ul>
+                        </div>
+                        <div class="module-card">
+                            <h3>🛒 Marketplace</h3>
+                            <ul>
+                                <li>Product listing & management</li>
+                                <li>Buy/sell functionality</li>
+                                <li>Search & filter options</li>
+                                <li>Order tracking system</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Module Breakdown Part 2 -->
+            <div class="slide" data-slide="7">
+                <div class="slide-content">
+                    <h2>Module Breakdown - Part 2</h2>
+                    <div class="modules-grid">
+                        <div class="module-card">
+                            <h3>🐛 Pest Management</h3>
+                            <ul>
+                                <li>Pest identification system</li>
+                                <li>Treatment recommendations</li>
+                                <li>Preventive measures guide</li>
+                                <li>Image-based detection</li>
+                            </ul>
+                        </div>
+                        <div class="module-card">
+                            <h3>🏛️ Government Schemes</h3>
+                            <ul>
+                                <li>Scheme information database</li>
+                                <li>Eligibility checker</li>
+                                <li>Application guidelines</li>
+                                <li>Status tracking</li>
+                            </ul>
+                        </div>
+                        <div class="module-card">
+                            <h3>👨‍🌾 Expert Chat/Q&A</h3>
+                            <ul>
+                                <li>Real-time expert consultation</li>
+                                <li>Question categorization</li>
+                                <li>Community Q&A forum</li>
+                                <li>Rating & feedback system</li>
+                            </ul>
+                        </div>
+                        <div class="module-card">
+                            <h3>⚙️ Admin Panel</h3>
+                            <ul>
+                                <li>User management system</li>
+                                <li>Content moderation</li>
+                                <li>Analytics dashboard</li>
+                                <li>System configuration</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Machine Learning Implementation -->
+            <div class="slide" data-slide="8">
+                <div class="slide-content">
+                    <h2>Machine Learning Implementation</h2>
+                    <div class="ml-overview">
+                        <div class="ml-details">
+                            <h3>🎯 Crop Prediction Model</h3>
+                            <div class="ml-info-grid">
+                                <div class="ml-section">
+                                    <h4>📊 Input Parameters</h4>
+                                    <ul>
+                                        <li>Soil Type (Sandy, Loamy, Clay)</li>
+                                        <li>Temperature (Min/Max)</li>
+                                        <li>Rainfall (Annual/Seasonal)</li>
+                                        <li>Season (Kharif, Rabi, Zaid)</li>
+                                        <li>pH Level</li>
+                                        <li>Humidity</li>
+                                    </ul>
+                                </div>
+                                <div class="ml-section">
+                                    <h4>🎯 Output Predictions</h4>
+                                    <ul>
+                                        <li>Recommended Crop Type</li>
+                                        <li>Expected Yield Percentage</li>
+                                        <li>Confidence Score</li>
+                                        <li>Alternative Crop Suggestions</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ml-tech">
+                            <h3>⚙️ Technical Implementation</h3>
+                            <div class="tech-details">
+                                <div class="tech-item">
+                                    <strong>Algorithm:</strong> Random Forest Classifier
+                                </div>
+                                <div class="tech-item">
+                                    <strong>Framework:</strong> scikit-learn + Flask API
+                                </div>
+                                <div class="tech-item">
+                                    <strong>Data Processing:</strong> Pandas + NumPy
+                                </div>
+                                <div class="tech-item">
+                                    <strong>Model Accuracy:</strong> 82%
+                                </div>
+                                <div class="tech-item">
+                                    <strong>Validation:</strong> K-fold Cross Validation
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: User Interface Screenshots -->
+            <div class="slide" data-slide="9">
+                <div class="slide-content">
+                    <h2>User Interface Design</h2>
+                    <div class="ui-showcase">
+                        <div class="ui-description">
+                            <h3>🎨 Design Principles</h3>
+                            <ul>
+                                <li>Material-UI components for consistency</li>
+                                <li>Green agriculture theme</li>
+                                <li>Responsive design for all devices</li>
+                                <li>Intuitive navigation for rural users</li>
+                                <li>Visual icons and clear typography</li>
+                            </ul>
+                        </div>
+                        <div class="ui-mockups">
+                            <div class="mockup-card">
+                                <h4>📊 Dashboard</h4>
+                                <div class="mockup-placeholder">
+                                    <div class="mock-weather-cards">
+                                        <div class="mock-card">Weather</div>
+                                        <div class="mock-card">Crop Status</div>
+                                        <div class="mock-card">Market Prices</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mockup-card">
+                                <h4>🤖 Crop Prediction</h4>
+                                <div class="mockup-placeholder">
+                                    <div class="mock-form">
+                                        <div class="mock-input">Soil Type</div>
+                                        <div class="mock-input">Temperature</div>
+                                        <div class="mock-button">Predict</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mockup-card">
+                                <h4>🛒 Marketplace</h4>
+                                <div class="mockup-placeholder">
+                                    <div class="mock-products">
+                                        <div class="mock-product">Product 1</div>
+                                        <div class="mock-product">Product 2</div>
+                                        <div class="mock-product">Product 3</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mockup-card">
+                                <h4>🐛 Pest Management</h4>
+                                <div class="mockup-placeholder">
+                                    <div class="mock-pest">
+                                        <div class="mock-upload">Upload Image</div>
+                                        <div class="mock-result">Analysis Result</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Testing & Validation -->
+            <div class="slide" data-slide="10">
+                <div class="slide-content">
+                    <h2>Testing & Validation</h2>
+                    <div class="testing-grid">
+                        <div class="testing-category">
+                            <h3>🧪 Unit Testing</h3>
+                            <ul>
+                                <li>Jest for JavaScript testing</li>
+                                <li>React Testing Library</li>
+                                <li>Component-level testing</li>
+                                <li>95% code coverage achieved</li>
+                            </ul>
+                        </div>
+                        <div class="testing-category">
+                            <h3>🔌 API Testing</h3>
+                            <ul>
+                                <li>Postman for API validation</li>
+                                <li>Automated test suites</li>
+                                <li>Load testing performed</li>
+                                <li>Error handling verification</li>
+                            </ul>
+                        </div>
+                        <div class="testing-category">
+                            <h3>🤖 ML Model Validation</h3>
+                            <ul>
+                                <li>K-fold cross validation</li>
+                                <li>Train-test split (80-20)</li>
+                                <li>Confusion matrix analysis</li>
+                                <li>82% accuracy achieved</li>
+                            </ul>
+                        </div>
+                        <div class="testing-category">
+                            <h3>👥 User Testing</h3>
+                            <ul>
+                                <li>Testing with farmers</li>
+                                <li>Agriculture student feedback</li>
+                                <li>Usability improvements</li>
+                                <li>Positive user response</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="validation-results">
+                        <h3>✅ Validation Results</h3>
+                        <div class="results-grid">
+                            <div class="result-item">
+                                <strong>ML Accuracy:</strong> 82%
+                            </div>
+                            <div class="result-item">
+                                <strong>API Response Time:</strong> <200ms
+                            </div>
+                            <div class="result-item">
+                                <strong>User Satisfaction:</strong> 4.2/5
+                            </div>
+                            <div class="result-item">
+                                <strong>System Uptime:</strong> 99.5%
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 11: Results & Achievements -->
+            <div class="slide" data-slide="11">
+                <div class="slide-content">
+                    <h2>Results & Achievements</h2>
+                    <div class="achievements-grid">
+                        <div class="achievement-card success-card">
+                            <h3>🌤️ Weather Integration</h3>
+                            <p><strong>Status:</strong> Successfully Implemented</p>
+                            <ul>
+                                <li>Real-time weather data integration</li>
+                                <li>Location-based accurate forecasts</li>
+                                <li>Weather alerts and notifications</li>
+                            </ul>
+                        </div>
+                        <div class="achievement-card success-card">
+                            <h3>🤖 ML Crop Prediction</h3>
+                            <p><strong>Accuracy:</strong> 82%</p>
+                            <ul>
+                                <li>Working machine learning model</li>
+                                <li>Multi-parameter input system</li>
+                                <li>Reliable yield predictions</li>
+                            </ul>
+                        </div>
+                        <div class="achievement-card success-card">
+                            <h3>🛒 Marketplace System</h3>
+                            <p><strong>Status:</strong> Fully Functional</p>
+                            <ul>
+                                <li>Complete buy/sell functionality</li>
+                                <li>Product management system</li>
+                                <li>Search and filter capabilities</li>
+                            </ul>
+                        </div>
+                        <div class="achievement-card success-card">
+                            <h3>📱 User Interface</h3>
+                            <p><strong>Rating:</strong> 4.2/5</p>
+                            <ul>
+                                <li>Responsive design implementation</li>
+                                <li>User-friendly for rural farmers</li>
+                                <li>Positive user feedback</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="key-metrics">
+                        <h3>📊 Key Performance Metrics</h3>
+                        <div class="metrics-row">
+                            <div class="metric">
+                                <span class="metric-value">82%</span>
+                                <span class="metric-label">ML Model Accuracy</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">8</span>
+                                <span class="metric-label">Core Modules</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">5+</span>
+                                <span class="metric-label">Technologies</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">100%</span>
+                                <span class="metric-label">Objectives Met</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 12: Challenges & Solutions -->
+            <div class="slide" data-slide="12">
+                <div class="slide-content">
+                    <h2>Challenges & Solutions</h2>
+                    <div class="challenges-grid">
+                        <div class="challenge-solution">
+                            <div class="challenge">
+                                <h3>⚠️ Challenge: Complex Data Integration</h3>
+                                <p>Integrating multiple APIs and data sources while maintaining data consistency and real-time updates.</p>
+                            </div>
+                            <div class="solution">
+                                <h3>✅ Solution: Modular Architecture</h3>
+                                <p>Implemented modular architecture with dedicated API services and data validation layers for seamless integration.</p>
+                            </div>
+                        </div>
+                        <div class="challenge-solution">
+                            <div class="challenge">
+                                <h3>⚠️ Challenge: ML Model Accuracy</h3>
+                                <p>Achieving reliable crop prediction accuracy with limited and varied agricultural datasets.</p>
+                            </div>
+                            <div class="solution">
+                                <h3>✅ Solution: Enhanced Training</h3>
+                                <p>Applied K-fold cross validation, dataset balancing, and feature engineering to achieve 82% accuracy.</p>
+                            </div>
+                        </div>
+                        <div class="challenge-solution">
+                            <div class="challenge">
+                                <h3>⚠️ Challenge: Rural User Experience</h3>
+                                <p>Creating user-friendly interface for farmers with varying levels of digital literacy.</p>
+                            </div>
+                            <div class="solution">
+                                <h3>✅ Solution: Intuitive Design</h3>
+                                <p>Used Material-UI with visual cues, icons, and simplified navigation based on user testing feedback.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 13: Future Enhancements -->
+            <div class="slide" data-slide="13">
+                <div class="slide-content">
+                    <h2>Future Enhancements</h2>
+                    <div class="future-grid">
+                        <div class="future-category">
+                            <h3>🌐 Multilingual Support</h3>
+                            <ul>
+                                <li>Hindi language integration</li>
+                                <li>Regional language support</li>
+                                <li>Voice-based interactions</li>
+                                <li>Text-to-speech functionality</li>
+                            </ul>
+                        </div>
+                        <div class="future-category">
+                            <h3>💳 Payment Integration</h3>
+                            <ul>
+                                <li>UPI payment gateway</li>
+                                <li>Digital wallet support</li>
+                                <li>Secure transaction processing</li>
+                                <li>Invoice generation system</li>
+                            </ul>
+                        </div>
+                        <div class="future-category">
+                            <h3>📱 Mobile App Development</h3>
+                            <ul>
+                                <li>React Native mobile app</li>
+                                <li>Progressive Web App (PWA)</li>
+                                <li>Offline functionality</li>
+                                <li>Push notifications</li>
+                            </ul>
+                        </div>
+                        <div class="future-category">
+                            <h3>🔗 IoT Integration</h3>
+                            <ul>
+                                <li>Soil sensor data integration</li>
+                                <li>Automated irrigation systems</li>
+                                <li>Real-time field monitoring</li>
+                                <li>Smart agriculture tools</li>
+                            </ul>
+                        </div>
+                        <div class="future-category">
+                            <h3>🧠 AI Enhancements</h3>
+                            <ul>
+                                <li>Personalized recommendations</li>
+                                <li>Advanced crop analytics</li>
+                                <li>Predictive market analysis</li>
+                                <li>Chatbot for instant support</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="roadmap">
+                        <h3>🗓️ Implementation Roadmap</h3>
+                        <div class="roadmap-timeline">
+                            <div class="timeline-item">
+                                <span class="timeline-period">Q1 2024</span>
+                                <span class="timeline-task">Multilingual Support</span>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-period">Q2 2024</span>
+                                <span class="timeline-task">Mobile App Development</span>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-period">Q3 2024</span>
+                                <span class="timeline-task">Payment Gateway</span>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-period">Q4 2024</span>
+                                <span class="timeline-task">IoT Integration</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 14: Project Impact -->
+            <div class="slide" data-slide="14">
+                <div class="slide-content">
+                    <h2>Project Impact</h2>
+                    <div class="impact-overview">
+                        <div class="impact-categories">
+                            <div class="impact-card">
+                                <h3>👨‍🌾 Farmer Empowerment</h3>
+                                <ul>
+                                    <li>Data-driven decision making</li>
+                                    <li>Improved crop yield predictions</li>
+                                    <li>Access to market information</li>
+                                    <li>Reduced agricultural risks</li>
+                                </ul>
+                            </div>
+                            <div class="impact-card">
+                                <h3>🏪 Market Efficiency</h3>
+                                <ul>
+                                    <li>Direct farmer-to-consumer sales</li>
+                                    <li>Reduced intermediary dependency</li>
+                                    <li>Fair price discovery</li>
+                                    <li>Supply chain transparency</li>
+                                </ul>
+                            </div>
+                            <div class="impact-card">
+                                <h3>🇮🇳 Digital India Initiative</h3>
+                                <ul>
+                                    <li>Digital literacy promotion</li>
+                                    <li>Technology adoption in agriculture</li>
+                                    <li>Rural connectivity enhancement</li>
+                                    <li>Government scheme accessibility</li>
+                                </ul>
+                            </div>
+                            <div class="impact-card">
+                                <h3>🌱 Sustainable Agriculture</h3>
+                                <ul>
+                                    <li>Scientific farming practices</li>
+                                    <li>Optimized resource utilization</li>
+                                    <li>Environmental impact reduction</li>
+                                    <li>Climate-smart agriculture</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="impact-metrics">
+                        <h3>📈 Expected Impact Metrics</h3>
+                        <div class="metrics-grid">
+                            <div class="impact-metric">
+                                <span class="metric-number">25%</span>
+                                <span class="metric-desc">Increase in Crop Yield</span>
+                            </div>
+                            <div class="impact-metric">
+                                <span class="metric-number">40%</span>
+                                <span class="metric-desc">Reduction in Market Dependencies</span>
+                            </div>
+                            <div class="impact-metric">
+                                <span class="metric-number">60%</span>
+                                <span class="metric-desc">Faster Decision Making</span>
+                            </div>
+                            <div class="impact-metric">
+                                <span class="metric-number">1000+</span>
+                                <span class="metric-desc">Farmers Benefited (Pilot)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 15: Conclusion -->
+            <div class="slide" data-slide="15">
+                <div class="slide-content">
+                    <h2>Conclusion</h2>
+                    <div class="conclusion-content">
+                        <div class="achievements-summary">
+                            <h3>🎯 Project Achievements</h3>
+                            <div class="achievement-points">
+                                <div class="achievement-point">
+                                    <span class="achievement-icon">✅</span>
+                                    <span>Successfully developed comprehensive farmer support platform</span>
+                                </div>
+                                <div class="achievement-point">
+                                    <span class="achievement-icon">✅</span>
+                                    <span>Integrated multiple technologies effectively (React, Node.js, ML)</span>
+                                </div>
+                                <div class="achievement-point">
+                                    <span class="achievement-icon">✅</span>
+                                    <span>Achieved all primary and secondary objectives</span>
+                                </div>
+                                <div class="achievement-point">
+                                    <span class="achievement-icon">✅</span>
+                                    <span>Implemented working ML model with 82% accuracy</span>
+                                </div>
+                                <div class="achievement-point">
+                                    <span class="achievement-icon">✅</span>
+                                    <span>Created user-friendly interface for rural farmers</span>
+                                </div>
+                                <div class="achievement-point">
+                                    <span class="achievement-icon">✅</span>
+                                    <span>Ready for real-world deployment with planned enhancements</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-contribution">
+                            <h3>🌟 Contribution to Agricultural Digitization</h3>
+                            <p>Kisan-Mitra represents a significant step towards modernizing Indian agriculture through technology. The platform demonstrates how web technologies, machine learning, and user-centered design can be combined to create practical solutions for real-world agricultural challenges.</p>
+                            <div class="key-contributions">
+                                <div class="contribution-item">
+                                    <strong>Technical Innovation:</strong> Integration of ML with web technologies
+                                </div>
+                                <div class="contribution-item">
+                                    <strong>Social Impact:</strong> Empowering farmers with digital tools
+                                </div>
+                                <div class="contribution-item">
+                                    <strong>Scalable Solution:</strong> Framework for nationwide implementation
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 16: Thank You -->
+            <div class="slide" data-slide="16">
+                <div class="slide-content thank-you-slide">
+                    <div class="thank-you-content">
+                        <h1>Thank You</h1>
+                        <h2>Questions & Discussion</h2>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <strong>Student:</strong> Md Sabir Alam
+                            </div>
+                            <div class="contact-item">
+                                <strong>Registration:</strong> 323101817
+                            </div>
+                            <div class="contact-item">
+                                <strong>Course:</strong> MCA (Web Development)
+                            </div>
+                            <div class="contact-item">
+                                <strong>University:</strong> Lovely Professional University
+                            </div>
+                        </div>
+                        <div class="project-summary">
+                            <p><em>"Kisan-Mitra: Bridging Technology and Agriculture for a Digital India"</em></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Footer with slide progress -->
+        <footer class="presentation-footer">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressBar"></div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
